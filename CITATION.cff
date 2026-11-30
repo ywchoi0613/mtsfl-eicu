@@ -28,6 +28,9 @@ preferred-citation:
       given-names: Minseok
   journal: "IEEE Journal on Selected Areas in Communications"
   year: 2026
-  notes: "Early Access"
+  volume: "44"
+  start: "6739"
+  end: "6755"
+  issn: "1558-0008"
   doi: "10.1109/JSAC.2026.3754367"
   url: "https://ieeexplore.ieee.org/document/11802812"

@@ -2,8 +2,8 @@
 
 Reproducibility code for the eICU experiments in **"Multi-Tier Split Federated
 Learning for Multi-Level Personalization" (MT-SFL)**, published in **IEEE Journal on
-Selected Areas in Communications (JSAC), Early Access, 2026**. This repository
-corresponds to the paper section *Evaluation on a Real Hierarchical Dataset*.
+Selected Areas in Communications (JSAC), vol. 44, pp. 6739–6755, 2026**.
+This repository corresponds to the paper section *Evaluation on a Real Hierarchical Dataset*.
 
 [IEEE Xplore](https://ieeexplore.ieee.org/document/11802812) |
 [DOI: 10.1109/JSAC.2026.3754367](https://doi.org/10.1109/JSAC.2026.3754367) |
@@ -28,7 +28,7 @@ validate MT-SFL on a real, naturally hierarchical dataset.
 
 **Multi-Tier Split Federated Learning for Multi-Level Personalization**  
 Yeonwoo Choi, Dong-Jun Han, Christopher G. Brinton, and Minseok Choi  
-*IEEE Journal on Selected Areas in Communications*, Early Access, 2026.  
+*IEEE Journal on Selected Areas in Communications*, vol. 44, pp. 6739–6755, 2026.  
 **DOI:** [10.1109/JSAC.2026.3754367](https://doi.org/10.1109/JSAC.2026.3754367)  
 **Paper:** [IEEE Xplore, document 11802812](https://ieeexplore.ieee.org/document/11802812)
 
@@ -168,7 +168,7 @@ eICU experiments:
 
 > Y. Choi, D.-J. Han, C. G. Brinton, and M. Choi, "Multi-Tier Split Federated
 > Learning for Multi-Level Personalization," *IEEE Journal on Selected Areas in
-> Communications*, early access, 2026, doi: 10.1109/JSAC.2026.3754367.
+> Communications*, vol. 44, pp. 6739–6755, 2026, doi: 10.1109/JSAC.2026.3754367.
 
 ```bibtex
 @article{choi2026mtsfl,
@@ -176,7 +176,10 @@ eICU experiments:
   title   = {Multi-Tier Split Federated Learning for Multi-Level Personalization},
   journal = {IEEE Journal on Selected Areas in Communications},
   year    = {2026},
-  note    = {Early Access},
+  volume  = {44},
+  pages   = {6739--6755},
+  keywords= {Modeling;Federated learning;Labeling;Training;Servers;Aggregates;Phenotypes;Accuracy;Testing;Pediatrics;Federated learning;split learning;multi-tier network},
+  issn    = {1558-0008},
   doi     = {10.1109/JSAC.2026.3754367},
   url     = {https://ieeexplore.ieee.org/document/11802812}
 }
@@ -184,8 +187,9 @@ eICU experiments:
 
 The same BibTeX entry is available in [`CITATION.bib`](CITATION.bib).
 [`CITATION.cff`](CITATION.cff) provides machine-readable citation metadata with the
-journal article as the preferred citation. Volume, issue, and final page range are
-omitted from this Early Access citation; use the DOI link for the current record.
+journal article as the preferred citation, including volume 44 and the final page
+range 6739–6755. No issue number is included because the IEEE citation export does
+not specify one.
 
 ## License
 
